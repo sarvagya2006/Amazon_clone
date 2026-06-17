@@ -1,0 +1,1 @@
+# This project uses the concepts of html and CSS to create a static clone of Amazon.com 
